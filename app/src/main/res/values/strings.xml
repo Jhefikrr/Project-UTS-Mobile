@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Temperature Converter</string>
+    <string name="fahrenheit_label">Fahrenheit (°F)</string>
+    <string name="celsius_label">Celsius (°C)</string>
+    <string name="fahrenheit_hint">Masukkan suhu dalam °F</string>
+    <string name="celsius_hint">Hasil konversi dalam °C</string>
+    <string name="reset_button">Reset</string>
+    <string name="app_title">Konverter Suhu</string>
+    <string name="subtitle">Verifikasi Suhu Gudang Es Krim</string>
+    <string name="footer_title">© 2024 Sistem Verifikasi Suhu Gudang</string>
+    <string name="footer_subtitle">Untuk Manajer Logistik</string>
+</resources>
